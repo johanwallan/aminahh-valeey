@@ -1,0 +1,8 @@
+{
+  "name": "ValleyJobs",
+  "description": "Professional freelancing marketplace for Kashmir with Escrow, 5% commission, and secure payments.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}

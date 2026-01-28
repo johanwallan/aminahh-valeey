@@ -1,0 +1,43 @@
+
+{
+  "name": "valleyjobs",
+  "version": "0.0.0",
+  "description": "Professional freelancing marketplace for Kashmir with Escrow and AI features.",
+  "type": "module",
+  "main": "index.tsx",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "0.1.1",
+    "@supabase/supabase-js": "2.47.10",
+    "lucide-react": "0.471.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.3",
+    "vite": "6.0.7"
+  },
+  "overrides": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "keywords": [
+    "freelance",
+    "marketplace",
+    "kashmir",
+    "escrow",
+    "ai",
+    "gemini"
+  ],
+  "author": "ValleyJobs Team",
+  "license": "MIT"
+}
